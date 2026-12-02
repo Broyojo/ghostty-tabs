@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>local.broyojo.ghostty-tabs</string>
+    <key>CFBundleName</key>
+    <string>Ghostty Tabs</string>
+    <key>CFBundleDisplayName</key>
+    <string>Ghostty Tabs</string>
+    <key>CFBundleExecutable</key>
+    <string>GhosttyTabs</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Ghostty Tabs reads your open Ghostty terminals to show them in Spotlight, and focuses the one you pick.</string>
+    <key>NSUserActivityTypes</key>
+    <array>
+        <string>com.apple.corespotlightitem</string>
+    </array>
+</dict>
+</plist>
